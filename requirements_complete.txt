@@ -1,0 +1,29 @@
+# Requirements for ECG-to-Report Generation Pipeline
+# Install using: pip install -r requirements_complete.txt
+
+# Core ML libraries
+torch>=2.0.0
+transformers>=4.30.0
+tokenizers>=0.13.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# ECG signal processing
+wfdb>=4.1.0
+
+# Evaluation metrics
+nltk>=3.8.0
+rouge-score>=0.1.2
+pycocoevalcap>=1.2
+
+# Utilities
+tqdm>=4.65.0
+
+# Training utilities  
+tensorboard>=2.13.0
+
+# Optional: for faster training
+# accelerate>=0.20.0
